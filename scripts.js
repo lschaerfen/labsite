@@ -22,7 +22,7 @@ function updateStickyHeader() {
     const styles = getComputedStyle(nav);
     const gap = parseFloat(styles.gap || '0');
     const rowHeight = card.offsetHeight + gap;
-    const maxHeightFor1Row = rowHeight + 1; // small buffer
+    const maxHeightFor1Row = rowHeight + 1; // small buffer.
 
     if (nav.offsetHeight > maxHeightFor1Row) {
         topbar.classList.remove('sticky-enabled');
